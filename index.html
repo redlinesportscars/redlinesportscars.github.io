@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<title>Redline, voitures à vendre</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Choisis ta voiture chez Redline, vois son prix tout de suite et réserve ton essai.">
+<meta property="og:title" content="Redline, voitures à vendre">
+<meta property="og:description" content="Choisis ta voiture, vois son prix tout de suite et réserve ton essai.">
+  <script type="module" crossorigin src="./assets/index-C3CadLhW.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BD3jg70X.css">
+  <meta property="og:image" content="https://redlinesportscars.github.io/apercu/audi-rs-q8.jpg">
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4zM8.500 8V7a3.500 3.500 0 0 1 7 0v1"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.500s7-6.400 7-11.700a7 7 0 0 0-14 0c0 5.300 7 11.700 7 11.700zM12 7.200a2.600 2.600 0 1 0 0 5.200 2.600 2.600 0 0 0 0-5.200z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m3.500 11 17-7-6.500 17-3-7.500zM11 13.500 20.500 4"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-aim" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM12 2.500V7M12 17v4.500M2.500 12H7M17 12h4.500"/></symbol>
+  <symbol id="i-jour" viewBox="0 0 24 24"><path d="M7 5h10a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3zM8 3v4M16 3v4M9 13.500l2.200 2.200 4-4.200"/></symbol>
+  <symbol id="i-bulle" viewBox="0 0 24 24"><path d="M12 4c4.700 0 8.500 3.300 8.500 7.500S16.700 19 12 19c-1.100 0-2.200-.2-3.200-.5L4.500 20l1.200-3.700a7 7 0 0 1-2.200-4.800C3.500 7.300 7.300 4 12 4z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M5.500 4h3l1.700 4.500-2 1.500a12 12 0 0 0 5.800 5.800l1.500-2L20 15.500v3a1.500 1.500 0 0 1-1.600 1.500A14.900 14.900 0 0 1 4 5.600 1.500 1.500 0 0 1 5.500 4z"/></symbol>
+  <symbol id="i-part" viewBox="0 0 24 24"><path d="M12 15V3.500M7.500 7.500 12 3l4.500 4.500M6 11.500H5v9h14v-9h-1"/></symbol>
+  <symbol id="i-go" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-loupe" viewBox="0 0 24 24"><circle cx="10.800" cy="10.800" r="6.800"/><path d="m16 16 4.800 4.800"/></symbol>
+  <symbol id="i-coeur" viewBox="0 0 24 24"><path d="M12 20.500S3.500 15.500 3.500 9.300A4.700 4.700 0 0 1 12 6.500a4.700 4.700 0 0 1 8.500 2.800c0 6.200-8.500 11.200-8.500 11.200z"/></symbol>
+  <symbol id="i-lire" viewBox="0 0 24 24"><path d="M8 5.500v13l10.500-6.500z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</svg>
+
+<div class="avance" id="avance" aria-hidden="true"></div>
+<header class="glass">
+  <button id="openMenu" class="ico" aria-label="Ouvrir le menu"><i></i><i></i><i></i></button>
+  <a class="logo" href="#top"><img src="./logo.svg" alt="Redline" width="118" height="42"></a>
+  <div>
+    <button id="openCherche" class="ico" aria-label="Chercher une voiture"><svg><use href="#i-loupe"/></svg></button>
+    <button id="openLieu" class="ico" aria-label="Lieu, où voir les voitures"><svg><use href="#i-pin"/></svg></button>
+    <button id="openCart" class="ico" aria-label="Ouvrir le panier"><svg><use href="#i-bag"/></svg><span id="count" hidden></span></button>
+  </div>
+</header>
+
+<dialog id="menu" class="drawer" aria-label="Menu" autofocus>
+  <div class="head"><img src="./logo.svg" alt="Redline" width="106" height="38"><button data-close aria-label="Fermer le menu"><svg><use href="#i-x"/></svg></button></div>
+  <button class="essai glass" data-go="essai"><span><b>Essayer une voiture</b><small id="essaiNom"></small></span><img id="essaiPhoto" src="" alt=""><i><svg><use href="#i-go"/></svg></i></button>
+  <div class="four">
+    <button class="glass" id="mesAimees" hidden><span></span><svg><use href="#i-coeur"/></svg></button>
+    <button class="glass" data-go="panier"><svg><use href="#i-bag"/></svg>Panier</button>
+    <button class="glass" data-go="lieu"><svg><use href="#i-pin"/></svg>Lieu</button>
+  </div>
+  <nav>
+    <a href="#top">Les voitures<svg><use href="#i-go"/></svg></a>
+    <a href="#marques">Chercher par marque<svg><use href="#i-go"/></svg></a>
+    <a href="#reprise">Vendre ma voiture<svg><use href="#i-go"/></svg></a>
+    <a href="#instagram">Instagram<svg><use href="#i-go"/></svg></a>
+    <a href="#questions">Les questions<svg><use href="#i-go"/></svg></a>
+  </nav>
+  <a class="contact glass" data-wa target="_blank" rel="noopener"><img src="./whatsapp.svg" alt="" width="30" height="30"><span><b>WhatsApp</b>Une question ?</span><i>Écrire<svg><use href="#i-go"/></svg></i></a>
+</dialog>
+
+<dialog id="cart" class="drawer right" aria-label="Panier">
+  <div class="head"><b>Panier</b><button data-close aria-label="Fermer le panier"><svg><use href="#i-x"/></svg></button></div>
+  <button class="wide glass" id="monRdv" hidden>Mon rendez-vous<svg><use href="#i-go"/></svg></button>
+  <div id="items"></div>
+  <form id="order" hidden>
+    <label>Ton nom<input id="who" autocomplete="name" maxlength="100" required></label>
+    <label>Ton téléphone<input id="tel" type="tel" autocomplete="tel" maxlength="20" required></label>
+    <details class="voirRegles glass">
+      <summary>Voir les options<svg><use href="#i-back"/></svg></summary>
+      <div class="switches"></div>
+      <p class="plus" aria-live="polite"><span>Options<small id="plusNote"></small></span><output class="fat" id="plus"></output></p>
+    </details>
+    <p class="sum" id="sumLigne"><span>Prix total</span><output id="sum" class="fat"></output></p>
+    <p class="err" id="orderErr" role="alert"></p>
+    <button class="go" id="envoyer">Demander mon rendez-vous</button>
+    <p class="note" id="orderNote">Rien à payer. Ton numéro sert seulement à confirmer le rendez-vous.</p>
+  </form>
+</dialog>
+
+<dialog id="liste" class="drawer" aria-labelledby="listeTitre">
+  <div class="head"><b id="listeTitre"></b><button data-close aria-label="Fermer la liste"><svg><use href="#i-x"/></svg></button></div>
+  <div class="filtres" id="listeFiltres" role="group" aria-label="Filtrer les voitures"></div>
+  <div id="listeAutos" class="autos"></div>
+</dialog>
+
+<dialog id="cherche" class="drawer right" aria-label="Chercher une voiture">
+  <div class="tape"><label class="glass"><svg><use href="#i-loupe"/></svg><input id="mot" type="search" placeholder="Trouve ta voiture" aria-label="Marque ou modèle" autocomplete="off" spellcheck="false" enterkeyhint="search" autofocus></label><button data-close aria-label="Fermer la recherche"><svg><use href="#i-x"/></svg></button></div>
+  <div class="filtres" id="trouveFiltres" role="group" aria-label="Filtrer les voitures"></div>
+  <p id="trouve" role="status"></p>
+  <div id="trouveAutos" class="autos"></div>
+</dialog>
+
+<dialog id="photos" class="drawer" aria-labelledby="photosTitre">
+  <div class="head"><h2 id="photosTitre"></h2><button data-close aria-label="Fermer les photos"><svg><use href="#i-x"/></svg></button></div>
+  <div id="mosaique"></div>
+  <div id="grande" hidden>
+    <div id="bande" tabindex="-1"></div>
+    <button class="rondV glass" id="grandeX" aria-label="Revenir à toutes les photos"><svg><use href="#i-x"/></svg></button>
+    <button class="rondV glass" id="avant" aria-label="Photo précédente"><svg><use href="#i-back"/></svg></button>
+    <button class="rondV glass" id="apres" aria-label="Photo suivante"><svg><use href="#i-back"/></svg></button>
+    <p class="glass" id="numero" aria-live="polite"></p>
+  </div>
+</dialog>
+
+<dialog id="fiche" class="drawer right" aria-labelledby="ficheNom">
+  <div class="head"><h2 id="ficheNom"></h2><button data-close aria-label="Fermer la fiche"><svg><use href="#i-x"/></svg></button></div>
+  <img id="fichePhoto" src="" alt="">
+  <p class="prix"><b class="fat" id="fichePrix"></b><small>TTC</small></p>
+  <dl id="ficheInfos"></dl>
+  <button class="go" id="ficheEssai">Réserver un essai</button>
+</dialog>
+
+<dialog id="projo" class="drawer" aria-labelledby="projoTitre">
+  <button class="rondV glass" data-close aria-label="Fermer la vidéo"><svg><use href="#i-x"/></svg></button>
+  <div><button id="ecran" aria-label="Mettre en pause"><video playsinline preload="none"></video><i class="rondV glass"><svg><use href="#i-lire"/></svg></i></button>
+  <div class="temps" aria-hidden="true"><i></i></div>
+  <p><b id="projoTitre"></b><span id="projoNote" role="status"></span></p></div>
+</dialog>
+
+<dialog id="lieu" class="drawer right" aria-labelledby="lieuTitre">
+  <div class="head"><h2 class="biais" id="lieuTitre"><span id="biais1"></span> <span id="biais2"></span></h2><button data-close aria-label="Fermer"><svg><use href="#i-x"/></svg></button></div>
+  <div id="rdv"></div>
+  <div class="plan"><div class="fond"></div>
+    <div class="repere"><span>Redline</span><i><img src="" alt="" id="reperePhoto"></i></div>
+    <button class="recentrer"><svg><use href="#i-aim"/></svg>Recentrer</button>
+    <div class="lieu glass"><p><b>Redline</b><span id="adresse"></span></p>
+      <a class="go" id="yAller" target="_blank" rel="noopener">Y aller<svg><use href="#i-go"/></svg></a>
+      <button class="go" id="lieuChoisir">Choisir<svg><use href="#i-go"/></svg></button></div>
+  </div>
+</dialog>
+
+<main id="top">
+<section class="stage" id="stage" aria-label="Choisir une voiture">
+  <div class="back">
+    <div class="vitre glass" id="vitre"></div>
+    <div aria-live="polite">
+      <p class="size" id="size"><b id="ch"></b><sup id="unite">ch</sup></p>
+      <h2 class="word" id="name"></h2>
+    </div>
+    <div class="road"></div>
+  </div>
+  <div id="cars" aria-hidden="true"></div>
+  <div class="home" id="home">
+    <h1 class="sr">Quelle voiture pour toi ?</h1>
+    <div class="rule" id="sizes" role="group" aria-label="Type de voiture"></div>
+    <div class="now" id="dispo" hidden><p class="dispo"><i></i><span><span id="dispoText"></span><span id="dispoPlus"> maintenant</span></span></p>
+    </div>
+    <button class="autre glass" id="autre" hidden></button>
+    <div class="rail glass" id="rail" role="group" aria-label="Changer de voiture"><i></i><button data-d="-2"><img alt="" draggable="false"></button><button data-d="-1"><img alt="" draggable="false"></button><button data-d="0" aria-current="true"><img alt="" draggable="false"></button><button data-d="1"><img alt="" draggable="false"></button><button id="tout" class="glass"><b></b>voitures...</button></div>
+    <button class="voisine" id="gauche" hidden></button>
+    <button class="voisine" id="droite" hidden></button>
+    <div class="foot" id="foot">
+      <div class="barre glass"><div class="price"><p><b class="fat" id="from"></b><small>TTC</small></p></div>
+      <button id="rent" class="go">Voir</button></div>
+    </div>
+  </div>
+
+  <form class="book" id="book" aria-labelledby="bookTitle" novalidate inert>
+    <h2 class="sr" id="bookTitle" tabindex="-1"></h2>
+    <button type="button" class="peek" id="back" aria-label="Changer de voiture"><svg><use href="#i-back"/></svg><span id="backTo"></span></button>
+    <div class="haut"><button type="button" class="peek" id="aime" aria-label="Garder cette voiture"><svg><use href="#i-coeur"/></svg></button><button type="button" class="peek" id="partager" aria-label="Partager cette voiture"><svg><use href="#i-part"/></svg><span aria-live="polite">Partager</span></button></div>
+    <p class="big dist"><b id="km"></b>km<span class="infos"><small id="lines"></small><button type="button" class="glass" id="voirFiche" aria-haspopup="dialog">Voir la fiche</button></span></p>
+    <div class="foot" id="bookFoot">
+      <div class="apercu" id="apercu" role="group" aria-label="Photos de la voiture"></div>
+      <p class="prix"><output class="fat" id="total"></output><small>TTC</small></p>
+      <div class="actions glass" id="actions">
+        <button type="button" id="add" aria-haspopup="dialog"><svg><use href="#i-jour"/></svg>Réserver un essai</button>
+        <a id="devis" target="_blank" rel="noopener"><svg><use href="#i-bulle"/></svg>Contacter</a>
+        <a id="appel"><svg><use href="#i-tel"/></svg>Appeler</a>
+      </div>
+      <p class="hint" id="appelNote" aria-live="polite"></p>
+    </div>
+    <div id="clock" popover role="dialog" aria-labelledby="clockTitle"><p id="clockTitle">Quand viens-tu ?</p><div class="days" id="days" role="group" aria-label="Jour du rendez-vous"></div><div id="clockGrid" role="group" aria-label="Heure du rendez-vous"></div><p class="hint" id="hint" aria-live="polite"></p></div>
+    <input type="hidden" id="start">
+  </form>
+</section>
+
+<section class="rules">
+  <div class="marques" id="marques">
+    <h2>Tu cherches quoi<br>comme voiture ?</h2>
+    <div role="group" aria-label="Marque de la voiture" id="logos"></div>
+  </div>
+  <div class="cartes">
+  <div class="reprise previens" id="previens" data-etape="0">
+    <div class="fonds"><img src="./images/audi-beton.webp" alt="Une Audi RS3 verte et une Audi RS3 grise sous une voûte en béton" loading="lazy"><img src="./images/mercedes-profil.webp" alt="" loading="lazy"><img src="./images/mercedes-ville.webp" alt="" loading="lazy"></div>
+    <div class="titre"><h2>Pas trouvée ?<br>On te prévient</h2><p>Dis-nous la voiture que tu cherches. Dès qu’elle arrive, on t’appelle.</p></div>
+    <form id="formPrevenir" novalidate>
+      <fieldset><label><input name="voiture" maxlength="80" aria-label="La voiture que tu cherches" placeholder="Quelle voiture ?" autocomplete="off" enterkeyhint="next" required></label></fieldset>
+      <fieldset hidden><label><input name="tel" type="tel" maxlength="20" aria-label="Ton numéro de téléphone" placeholder="Ton numéro ?" autocomplete="tel" enterkeyhint="send" required></label></fieldset>
+      <button class="go" aria-label="Continuer"><svg><use href="#i-go"/></svg></button>
+      <p class="err" role="alert"></p>
+      <small>Il sert seulement à te prévenir.</small>
+    </form>
+    <div class="merci glass" tabindex="-1" hidden><h2>C’est noté</h2><p></p></div>
+  </div>
+  <div class="reprise" id="reprise">
+    <img class="fond" src="./images/reprise-ville.webp" alt="Un SUV Mercedes gris roule en ville, le décor file derrière lui" loading="lazy">
+    <div class="titre"><h2>On reprend<br>ta voiture</h2><p>Entre ta plaque, ajoute quelques photos. Redline te rappelle.</p></div>
+    <form id="formReprise" data-etape="0" novalidate>
+      <fieldset>
+        <legend class="sr">Ta plaque</legend>
+        <label class="plaque"><span><i aria-hidden="true">F</i><input name="plaque" aria-label="La plaque de ta voiture" placeholder="AA-123-AA" maxlength="11" autocomplete="off" autocapitalize="characters" spellcheck="false" required><i aria-hidden="true"></i></span></label>
+      </fieldset>
+      <fieldset hidden>
+        <legend class="sr">Son état</legend>
+        <label>Combien de kilomètres ?<input name="km" inputmode="numeric" maxlength="7" placeholder="90 000" autocomplete="off" required></label>
+        <div id="choixReprise"></div>
+      </fieldset>
+      <fieldset hidden>
+        <legend class="sr">Tes photos et ton numéro</legend>
+        <div class="vues" id="vues"><label class="ajout"><input type="file" id="fichiers" accept="image/*" multiple><i><svg aria-hidden="true"><use href="#i-part"/></svg></i><span class="souris">Dépose tes photos</span><span class="doigt">Choisis tes photos</span></label>
+          <button type="button" class="ajout prendre" id="prendre"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3.500l1.500-2.500h6L16.500 8H20v11H4z"/><circle cx="12" cy="13" r="3.500"/></svg></i>Prends une photo</button>
+          <div id="viseur" hidden><video playsinline muted aria-label="Ce que voit ta caméra"></video><button type="button" id="fermerViseur" aria-label="Fermer la caméra"><svg><use href="#i-x"/></svg></button><button type="button" class="prendre" id="declencher" aria-label="Prendre la photo"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3.500l1.500-2.500h6L16.500 8H20v11H4z"/><circle cx="12" cy="13" r="3.500"/></svg></i></button></div>
+          <input type="file" id="appareil" accept="image/*" capture="environment" hidden></div>
+        <div class="deux">
+          <label>Ton nom<input name="nom" maxlength="100" autocomplete="name" required></label>
+          <label>Ton téléphone<input name="tel" type="tel" maxlength="20" autocomplete="tel" required></label>
+        </div>
+      </fieldset>
+      <p class="err" id="repriseErr" role="alert"></p>
+      <div class="suite"><button type="button" class="glass" id="repriseAvant" hidden aria-label="Étape d’avant"><svg><use href="#i-back"/></svg></button><button class="go" id="repriseSuite" aria-label="Continuer"></button></div>
+      <small>Tes infos servent seulement à te répondre.</small>
+    </form>
+    <div class="merci glass" id="merci" tabindex="-1" hidden><h2>C’est envoyé</h2><p></p></div>
+  </div>
+  </div>
+  <div class="insta" id="instagram">
+    <h2 class="sr">Redline sur Instagram</h2>
+    <a data-insta target="_blank" rel="noopener">
+      <div class="duo" aria-hidden="true">
+        <div class="tel reel"><div><img src="./insta/reel.webp" alt="" loading="lazy">
+          <p><img src="./insta/logo-blanc.png" alt=""><b data-compte></b><span>Suivre</span></p>
+          <div class="cote"><svg viewBox="0 0 24 24"><path class="coeur" d="M12 20.500S3.500 15.500 3.500 9.300A4.700 4.700 0 0 1 12 6.500a4.700 4.700 0 0 1 8.500 2.800c0 6.200-8.500 11.200-8.500 11.200z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 0-3.300 6.500L20.500 20l-1.300-3.700A8 8 0 0 0 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="m3.500 11 17-7-6.500 17-3-7.500zM11 13.500 20.500 4"/></svg></div><div class="bas"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/></svg><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="M12 8.500v7M8.500 12h7"/></svg><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="m10.500 9 4.500 3-4.500 3z"/></svg><img src="./insta/logo-blanc.png" alt=""></div></div></div>
+        <div class="tel profil"><div>
+          <p class="nomI"><b data-compte></b><svg class="ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m7.500 12.500 3 3 6-6.500"/></svg></p>
+          <div class="qui"><img src="./insta/logo-blanc.png" alt=""><p><b data-abonnes></b>abonnés</p></div>
+          <p class="bio"><b>Redline</b>Concession automobile</p>
+          <p class="suivre">Suivre</p>
+          <div class="grille"><img src="./insta/1.webp" alt="" loading="lazy"><img src="./insta/2.webp" alt="" loading="lazy"><img src="./insta/3.webp" alt="" loading="lazy"><img src="./insta/4.webp" alt="" loading="lazy"><img src="./insta/5.webp" alt="" loading="lazy"><img src="./insta/6.webp" alt="" loading="lazy"><img src="./insta/7.webp" alt="" loading="lazy"><img src="./insta/8.webp" alt="" loading="lazy"><img src="./insta/9.webp" alt="" loading="lazy"></div><div class="bas"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/></svg><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="M12 8.500v7M8.500 12h7"/></svg><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="m10.500 9 4.500 3-4.500 3z"/></svg><img src="./insta/logo-blanc.png" alt=""></div></div></div>
+      </div>
+      <span class="bulle glass"><img src="./insta/logo-blanc.png" alt=""><span><b>+<span data-abonnes></span></b>abonnés sur Instagram</span><i><svg aria-hidden="true"><use href="#i-go"/></svg></i></span>
+    </a>
+    <p class="geant" aria-hidden="true">Redline</p>
+  </div>
+  <div class="parties" id="parties" hidden>
+    <div class="titreP"><h2>Elles sont parties</h2><button class="go" id="partiesSuite" aria-label="Voir les suivantes"><svg><use href="#i-go"/></svg></button><p>Elles roulent déjà avec quelqu’un d’autre.<small id="partiesExemple">Ventes d’exemple</small></p></div>
+    <ul id="partiesFile" tabindex="0" aria-label="Voitures vendues"></ul>
+  </div>
+  <div class="avis" id="avis">
+    <p class="sur">Avis clients</p>
+    <h2>Ils en parlent <span>mieux que nous.</span></h2>
+    <p class="sous">Les retours de ceux qui sont repartis avec.</p>
+    <div class="score"><span id="noteEtoiles"></span><p><b id="note"></b></p><small id="avisExemple">Note et avis d’exemple</small></div>
+    <div class="file" id="file"></div>
+  </div>
+  <div class="faq" id="questions">
+    <h2>Tes questions</h2>
+    <div class="glass" id="faq"></div>
+  </div>
+  <footer>
+    <div>
+      <p>Redline. Voitures, prix et options d’exemple, à valider avant la mise en ligne.</p>
+    </div>
+  </footer>
+</section>
+</main>
+</body>
+</html>
