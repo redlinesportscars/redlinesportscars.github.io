@@ -152,7 +152,8 @@ header>div{display:flex;justify-content:flex-end;align-items:center}
 .road{position:absolute;left:0;right:0;top:var(--basse);height:3px;background:linear-gradient(90deg,var(--ink) var(--at,100%),#c3c8d2 0)}
 
 .home{position:absolute;z-index:1;inset:0;pointer-events:none;transition:opacity .5s,translate .7s var(--ease)}
-.home>*{position:absolute;pointer-events:auto}
+/* Rien ne se montre avant d’avoir sa place */
+.attend{visibility:hidden}.home>*{position:absolute;pointer-events:auto}
 .on .home{opacity:0;translate:0 30px;visibility:hidden;transition:opacity .4s,translate .7s var(--ease),visibility 0s .5s}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .peek{right:var(--side);top:104px;display:flex;align-items:center;gap:8px;min-height:48px;padding:0 18px 0 14px;border-radius:99px;font-weight:650}.peek svg{width:23px;height:23px}
@@ -234,8 +235,6 @@ header>div{display:flex;justify-content:flex-end;align-items:center}
 .piece{display:grid;grid-template-columns:1fr 1fr;padding:6px;border-radius:26px}.piece button{min-height:56px;border-radius:21px;font:700 18px/1.1 'Space Grotesk Variable',sans-serif;letter-spacing:-.045em;color:#565e6e;transition:background .3s,color .3s}.piece [aria-pressed=true]{background:var(--smoke);box-shadow:var(--shine);color:#fff}
 .err{font-weight:650;color:var(--oubli)}.err:not(:empty){margin:0 0 12px}#order .go{width:100%}
 #monRdv{margin-bottom:14px}.demo{margin-bottom:14px;font-weight:650}
-.biais{display:grid;justify-items:start;font-size:clamp(34px,10vw,64px);line-height:1;letter-spacing:-.06em;color:#fff}.biais span{padding:.08em .22em .14em;background:#23262f;rotate:-2deg}.biais span+span{margin:-.06em 0 0 -.02em;rotate:1.2deg}
-#lieu .head{align-items:start;margin-bottom:32px}
 #lieu{width:min(760px,100%)}
 .plan{position:relative;height:clamp(400px,58svh,560px);border-radius:32px;overflow:hidden;background:#eceef1;box-shadow:0 26px 50px -22px rgb(20 25 60/.35)}.plan .fond{position:absolute;inset:0;font:inherit}
 .repere{display:grid;justify-items:center;gap:7px;pointer-events:none}.repere span{padding:11px 17px;border-radius:17px;background:#fff;box-shadow:0 8px 20px -8px rgb(20 25 60/.4);font:700 18px/1 'Space Grotesk Variable',sans-serif;letter-spacing:-.045em;color:var(--ink)}
