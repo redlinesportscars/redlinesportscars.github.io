@@ -13,8 +13,8 @@
 <!-- La première voiture passe avant les photos du bas de la page -->
 <link rel="preload" href="./voitures/audi-rs-q8.webp" as="image" fetchpriority="high">
 <link rel="preload" href="./etat.json" as="fetch" crossorigin>
-  <script type="module" crossorigin src="./assets/index-muR32jQX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C3PGKltd.css">
+  <script type="module" crossorigin src="./assets/index-B4oxOeaD.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-RlIkx9Lv.css">
   <meta property="og:url" content="https://redlinesportscars.github.io/">
   <meta property="og:image" content="https://redlinesportscars.github.io/apercu/verre.jpg">
   <meta property="og:image:width" content="1200">
@@ -138,6 +138,19 @@
   </div>
 </dialog>
 
+<dialog id="ecrire" class="drawer right" aria-labelledby="ecrireTitre">
+  <div class="head"><b id="ecrireTitre">Écris-nous</b><button data-close aria-label="Fermer"><svg><use href="#i-x"/></svg></button></div>
+  <div class="item glass" id="ecrireVoiture"></div>
+  <form id="ecrireForm">
+    <label>Ton message<textarea name="message" rows="4" maxlength="600" required></textarea></label>
+    <label>Ton téléphone<input name="tel" type="tel" autocomplete="tel" maxlength="20" required></label>
+    <p class="err" id="ecrireErr" role="alert"></p>
+    <button class="go">Envoyer</button>
+    <p class="note">Redline te répond par message.</p>
+  </form>
+  <div id="ecrireOk" tabindex="-1" role="status" hidden><h2>Message envoyé</h2><p></p></div>
+</dialog>
+
 <main id="top">
 <section class="stage" id="stage" aria-label="Choisir une voiture">
   <div class="back">
@@ -174,8 +187,8 @@
       <p class="prix"><output class="fat" id="total"></output><small>TTC</small></p>
       <div class="actions glass" id="actions">
         <button type="button" id="add" aria-haspopup="dialog"><svg><use href="#i-jour"/></svg>Réserver un essai</button>
-        <a id="devis" target="_blank" rel="noopener"><svg><use href="#i-bulle"/></svg>Contacter</a>
-        <a id="appel"><svg><use href="#i-tel"/></svg>Appeler</a>
+        <button type="button" id="devis" aria-haspopup="dialog"><svg><use href="#i-bulle"/></svg>Contacter</button>
+        <a id="appel" target="_blank" rel="noopener"><svg><use href="#i-tel"/></svg>Appeler</a>
       </div>
       <p class="hint" id="appelNote" aria-live="polite"></p>
     </div>
